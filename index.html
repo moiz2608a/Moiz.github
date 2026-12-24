@@ -1,230 +1,80 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>2608ahtml</title>
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <script src="./assets/js/style.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Registration</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f3f5f8; color: #172033; }
+    header { background: #101c32; color: white; padding: 22px 8%; }
+    header h1 { margin: 0; }
+    main { max-width: 1000px; margin: 35px auto; padding: 0 18px; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; margin-bottom: 30px; }
+    .hero img { width: 100%; min-height: 220px; object-fit: cover; border-radius: 14px; }
+    .panel { background: white; padding: 28px; border-radius: 14px; box-shadow: 0 5px 22px #17203314; }
+    .panel h2 { margin-top: 0; }
+    .field { margin: 15px 0; }
+    label { display: block; margin-bottom: 7px; font-weight: 600; }
+    input, select, textarea { width: 100%; padding: 12px; border: 1px solid #cbd2dc; border-radius: 7px; font: inherit; }
+    button { background: #1769d2; color: white; border: 0; padding: 13px 22px; border-radius: 7px; cursor: pointer; font-weight: 700; }
+    button:hover { background: #1055ad; }
+    #form-message { margin-top: 15px; color: #176b3a; font-weight: 600; }
+    @media (max-width: 700px) { .hero { grid-template-columns: 1fr; } }
+  </style>
 </head>
-
 <body>
-    <div class="main-div">
-        <div class="after-main-div">
-            <p>A car is a four-wheeled motor vehicle designed primarily to transport people from one place to another.
-                Cars are available in many styles, including sedans, SUVs, hatchbacks, sports cars, and electric
-                vehicles. They provide comfort, convenience, and independence for daily travel. Modern cars often
-                include features such as air conditioning, advanced safety systems, touchscreen displays, cameras, and
-                fuel-efficient or electric powertrains.
-
-            </p>
-        </div>
-    </div>
-    <div class="formating text">
-    this is an example of<del>deleted</del> <ins>inserted
-    </ins>text.<br>
-    this is an example of<strong>strong</strong>text.<br>
-    this is an example of<sub>subscription</sub>text.<br>
-    this is an example of <sup>superscript</sup>text.<br>
-
-    </div>
-    <div class="citation-div">
-        <cite>
-            <h4>citation</h4>
-            <strong>and <b>tag is semantic meaning :while both tags visually render text in bold</strong>
-                </cite>
-    </div>
-    <div class="order-list-div">
-        <h4>ORDER LIST</h4>
-        <ol>
-            <li>sugar</li>
-            <li>soap</li>
-            <li>shampoo</li>
-        </ol>
-    </div>
-    <div class="unorder-list-div">
-    <h4>unorder-list</h4>
-    <ul>
-        <li>sugar</li>
-        <li>soap</li>
-        <li>shampoo</li>
-        <li>daal</li>
-    </ul>
-    </div>
-<main>
-     <header class="main header">
-        <div class="logo">
-            <img src="assets/image/Toyota-logo (1).png" />
-        </div>
-        <nav class="nav">
-           <ul>
-              <li><a href="./index.html">home</a></li>
-              <li><a href="./about.html">about us</a></li>
-              <li><a href="./contact.html">contact us</a></li>
-              <li><a href=""></a></li>
-            </ul>
-            </nav>
-
-            <section class="price table" id="price table">
-            <h1>price table</h1>
-            <div class="price table-main">
-                <div class="price-table-div">
-                    <table border="1">
-                        <tr>
-                            <th>model</th>
-                            <th>years</th>
-                            <th>price</th>
-                        </tr>
-                        <tr>
-                            <td>toyota vitz</td>
-                            <td>2010-2020</td>
-                            <td>31.82-49.50 lakh</td>
-                        </tr>
-                        <tr>
-                            <td>toyota passo</td>
-                            <td>2010-2016</td>
-                            <td>26.02-35.40 lakh</td>
-                        </tr>
-                        <tr>
-                            <td>toyota Aqua</td>
-                            <td>2012-2021</td>
-                            <td>varies</td>
-                        </tr>
-                        <tr>
-                            <td>toyota corolla axios</td>
-                            <td>2007-2020</td>
-                            <td>28.74-55 lakh</td>
-
-                        </tr>
-                    </table>
-                </div>
-            </div>
-            </section>
-            <section class="array-section">
-                <div>
-                    <table border="1">
-                        <thead>
-                            <h1>Single Dimension Array</h1>
-                            <tr><th>Name</th></tr>
-                        </thead>
-                        <tbody id="car-data-array">
-
-                    </tbody>
-                    </table>
-                    <table border="1 class=multi-array">
-                        <thead>
-                            <h1>Multi Dimension Array</h1>
-                            <tr><th>Name</tr>
-                            <th>price</th> 
-                            <th>bodytype</th> 
-                            </tr>
-                        </thead> 
-                        <tbody id="car-two-array">
-                            
-                            </tbody>
-                            </table>
-                </div>
-            </section>
-        <section>
-            <div class="flex container">
-    <div style="order: 3">A</div>
-    <div style="order: 2">B</div> 
-    <div style="order: 4">C</div>
-    <div style="order: 1">d</div>
-            </div>
-        </section>
-
-        <section class="Arithmetic">
-        <h1>Arithmetic operator</h1>
-        <p>Additional</p>  
-        <div class="result" id="result-a"></div>
-        <p>minus</p>
-        <div class="result" id="result-a"></div>
-        <p>multiple</p> 
-        <div class="result" id="result-c"></div>
-        <p>divide</p>
-        <div class="result" id="result-d"></div>
-        </section>
-        <section>
-            <h1>loops</h1>
-            <h2>for Loop</h2>
-            <P id="for-loop"></P>
-                 <h2>While loop</h2>
-               <p id="While-Loop"></p> 
-        </section> 
-
-    <section id="flex section">
-        <h1>flex section</h1>
-        <div class="flex container">
-     <div><img src="./assets/image/grid1.avif"/></div>
-     <div><img src="./assets/image/grid2.avif"/></div>
-     <div><img src="./assets/image/grid3.avif"/></div>
-        </div>
+  <header><h1>Car Registration</h1></header>
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Register your interest in a car</h2>
+        <p>Fill out the form below and submit your details.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Modern car on the road">
     </section>
-    <section id="contact us" class="contact_us">
-        <div class="contact_form">
-            <h1>contact form</h1>
-            <form>
-            <label>enter your name </label> 
-            <div>
-                <input id="focusinput" type="text" place holder="enter your name " required />
-            </div>
-            <label>enter your number</label>
-            <div>
-            <input type="email" placeholder="enter your number" />
-            </div>
-            <label>enter your email</label>
-        <div>
-            <input type="email" place holder="enter your email" />
-        </div> 
-        <input class="submit-btn" type="submit" />
-            </form>
+    <section class="panel">
+      <h2>Registration Form</h2>
+      <form id="registration-form">
+        <div class="field">
+          <label for="full-name">Full name</label>
+          <input id="full-name" name="fullName" type="text" placeholder="Enter your full name" required>
         </div>
-        <div class="booking_btn">
-            <button id="booking">booking</button>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required>
         </div>
-    </section>
-
-    <section>
-        <h1>Car buying result</h1>
-        <p id="result-ob"></p>
-    </section>
-
-
-
-
-     
-     <section id="grid-section">
-        <h1>grid-section</h1>
-        <p id="grid-p"></p>
-       <div class="flex-container">
-       <div class="item1"><a href="https://www.toyota-central.com/vehicle/landcruiser" target="blank"><img src="./assets/image/grid4.avif"/></a>
-       </div>
-       <div class="item2"><img src="./assets/image/grid5.avif"/>
-        <h1>Car</h1>
-        <button id="buynow-btn">Buy Now</button>
-    </div>
-       <div class="item3"><img src="./assets/image/grid6.avif"/>
-      <h1>Car 2</h1>
-        <button id="carover">Buy Now</button>
-    </div>
-       <div class="item4"><img src="./assets/image/grid7.avif"/></div>
-       <div class="item5"><img src="./assets/image/grid8.avif"/></div>
-       <div class="item6"><img src="./assets/image/grid9.avif"/></div>
-    </section>
-
-    </body>
-    </html>
-    <body>
-        <h2>Drag and Drop</h2>
-        <div id="box" draggable="true" style="background-color: orange; padding: 20px; width: 100px;">
-            drag me
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
         </div>
-        <div id="drop" style="border:2px solid black; padding: 30px; margin-top: 20px;">drop her
-            
-    
-        
-            
-
-
-        
-
+        <div class="field">
+          <label for="car-model">Car model</label>
+          <select id="car-model" name="carModel" required>
+            <option value="">Select a car model</option>
+            <option>Toyota Corolla</option>
+            <option>Toyota Yaris</option>
+            <option>Toyota Aqua</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Additional message (optional)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+        </div>
+        <button type="submit">Register</button>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script>
+    document.getElementById("registration-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("form-message").textContent =
+        "Thank you! Your form is ready. This demo does not send or save your details.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
